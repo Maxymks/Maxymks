@@ -1,5 +1,6 @@
 <div align="center">
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Maxymks&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20.NET%20%7C%20Web%20%7C%20Rust&descAlignY=58" width="100%" />
+  
 # Hi there 👋, I'm Maxymks
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Developer+%7C+Student;C%23+%26+.NET+%7C+Web+%7C+Rust;Always+learning+something+new" alt="Typing SVG" />
