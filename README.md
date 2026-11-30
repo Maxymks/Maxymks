@@ -1,36 +1,50 @@
-## Hi there 👋, I`m Maxymks
+<div align="center">
 
-## 🧑‍💻 About me:
-  - 🌱 Studying: Angular, Electron.
+# Hi there 👋, I'm Maxymks
 
-## 🛠️ Stack:
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![JavaScript](https://skillicons.dev/icons?i=javascript)
-![GIT](https://skillicons.dev/icons?i=git)
-![GIT](https://skillicons.dev/icons?i=github)
-![GIT](https://skillicons.dev/icons?i=vscode)
-![GIT](https://skillicons.dev/icons?i=visualstudio)
-![GIT](https://skillicons.dev/icons?i=powershell)
-![GIT](https://skillicons.dev/icons?i=php)
-![GIT](https://skillicons.dev/icons?i=cs)
-![GIT](https://skillicons.dev/icons?i=npm)
-![GIT](https://skillicons.dev/icons?i=mysql)
-![GIT](https://skillicons.dev/icons?i=bootstrap)
-![GIT](https://skillicons.dev/icons?i=windows)
-![GIT](https://skillicons.dev/icons?i=nodejs)
-![GIT](https://skillicons.dev/icons?i=docker)
-![GIT](https://skillicons.dev/icons?i=angular)
-![GIT](https://skillicons.dev/icons?i=typescript)
-![GIT](https://skillicons.dev/icons?i=phpstorm)
-![GIT](https://skillicons.dev/icons?i=webstorm)
-![GIT](https://skillicons.dev/icons?i=figma)
-![GIT](https://skillicons.dev/icons?i=jquery)
-![GIT](https://skillicons.dev/icons?i=markdown)
-![GIT](https://skillicons.dev/icons?i=vite)
-![GIT](https://skillicons.dev/icons?i=electron)
-![GIT](https://skillicons.dev/icons?i=svg)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Developer+%7C+Student;C%23+%26+.NET+%7C+Web+%7C+Rust;Always+learning+something+new" alt="Typing SVG" />
 
-## 📊 Statistics:
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Maxymks&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Maxymks&layout=compact&theme=tokyonight)
+</div>
+
+---
+
+## 🧑‍💻 About me
+
+- 🌱 Currently studying: **Angular**, **Electron**
+- 🎯 Interested in: desktop apps, web development, 3D
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### 🌐 Web
+![Web](https://skillicons.dev/icons?i=html,css,js,php,nodejs,mysql&perline=6)
+
+### 🖥️ Desktop & Languages
+![Desktop](https://skillicons.dev/icons?i=cs,dotnet,python,rust&perline=4)
+
+![XAML](https://img.shields.io/badge/XAML-0C54C2?style=for-the-badge)
+![MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+### 🧰 Tools & Environment
+![Tools](https://skillicons.dev/icons?i=vscode,visualstudio,github,powershell,windows&perline=5)
+
+### 🎨 3D
+![3D](https://skillicons.dev/icons?i=blender)
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Maxymks&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maxymks&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Maxymks&theme=tokyonight&hide_border=true" />
+
+</div>
